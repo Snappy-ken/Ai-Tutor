@@ -1,0 +1,9 @@
+student_id,year,preferred_language,consent_given
+S001,1,English,True
+S002,1,Swahili,True
+S003,2,English,True
+S004,2,Mixed,True
+S005,3,English,True
+S006,3,Swahili,True
+S007,1,Mixed,True
+S008,2,English,False
