@@ -1,3 +1,4 @@
+#Ai-Tutor =  Mwalimu
 # Mwalimu: an offline Socratic AI tutor
 
 Mwalimu ("teacher" in Swahili) helps students think instead of copying answers. It asks guiding questions,
